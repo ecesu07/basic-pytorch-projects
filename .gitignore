@@ -1,0 +1,32 @@
+# DATA & LARGE FILES
+data/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Model files
+*.pth
+*.pt
+*.ckpt
+
+# PYTHON
+__pycache__/
+*.pyc
+*.pyo
+
+# JUPYTER
+.ipynb_checkpoints/
+
+# VIRTUAL ENV
+venv/
+.venv/
+env/
+
+# EDITOR
+.vscode/
+.idea/
+
+# OS FILES
+.DS_Store
+Thumbs.db
