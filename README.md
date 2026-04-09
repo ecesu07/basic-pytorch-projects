@@ -1,34 +1,29 @@
-\# Basic PyTorch Projects
+# Basic PyTorch Projects
 
+This repository contains basic implementations of various deep learning models using PyTorch. The projects are created for learning and experimentation purposes.
 
+## Projects
 
-This repository contains basic PyTorch implementations of various deep learning models:
+- Artificial Neural Networks (ANN)
+- Convolutional Neural Networks (CNN)
+- Recurrent Neural Networks (RNN)
+- Long Short-Term Memory (LSTM)
+- Generative Adversarial Networks (GANs)
+- Radial Basis Function Networks (RBFN)
+- Autoencoders
+- Transfer Learning
+- ResNet
+- Deep Q-Learning (DQL)
+- Transformers
 
+## Technologies
 
+- Python
+- PyTorch
+- NumPy
+- Matplotlib
+- scikit-learn
 
-\- ANN
+## Notes
 
-\- CNN
-
-\- RNN
-
-\- LSTM
-
-\- GANs
-
-\- RBFN
-
-\- Autoencoders
-
-\- Transfer Learning
-
-\- ResNets
-
-\- Deep Q-Learning
-
-\- Transformers
-
-
-
-These projects are created for learning and experimentation purposes.
-
+- Some large datasets and trained model files are not included in the repository.
